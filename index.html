@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CredVault | Certificate Issuing & Verification Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body data-root="./" data-page="home">
+  <div id="site-header"></div>
+
+  <main class="container hero">
+    <div class="hero-text">
+      <h1>CredVault</h1>
+      <p class="tagline">Certificate Issuing &amp; Verification Platform</p>
+
+      <div class="actions-stack">
+        <a class="action action-primary" href="request/index.html">
+          <strong>Request Certificate</strong>
+          <span>Fill in a short form to apply</span>
+        </a>
+        <a class="action" href="track/index.html">
+          <strong>Track Application</strong>
+          <span>Check progress with your Application ID</span>
+        </a>
+        <a class="action" href="verify/index.html">
+          <strong>Verify Certificate</strong>
+          <span>Confirm a certificate is genuine</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- decorative sample certificate, uses the same dummy data as the rest of the site -->
+    <div class="specimen" aria-hidden="true">
+      <p class="specimen-label">Certificate ID</p>
+      <p class="specimen-id">CV-2026-001</p>
+      <p class="specimen-label">Issued to</p>
+      <p class="specimen-name">Aarav Sharma</p>
+      <p class="specimen-meta">Pune, Maharashtra</p>
+      <p class="specimen-meta">Issued on 06 Nov 2026</p>
+      <span class="stamp stamp-valid">Valid</span>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+</body>
+</html>

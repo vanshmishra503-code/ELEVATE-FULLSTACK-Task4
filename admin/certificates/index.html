@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Certificates | CredVault Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body data-root="../../" data-page="admin-certificates" data-area="admin">
+  <div id="site-header"></div>
+
+  <main class="container page">
+    <h1>Certificates</h1>
+    <p class="lead" id="summary"></p>
+    <p class="flash" id="message" role="status"></p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Certificate ID</th><th>Name</th><th>Phone</th><th>City</th>
+            <th>State</th><th>Issued On</th><th>Status</th><th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="certs-body"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="../../js/data.js"></script>
+  <script src="../../js/common.js"></script>
+  <script src="../../js/certificates.js"></script>
+</body>
+</html>
